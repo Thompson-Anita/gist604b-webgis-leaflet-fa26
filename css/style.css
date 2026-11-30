@@ -38,7 +38,7 @@ h1 { margin: 0; color: var(--forest); font-size: clamp(20px, 3vw, 27px); }
 .legend strong { color: #405448; font-size: 12px; }
 .legend small { color: var(--muted); font-size: 10px; overflow-wrap: anywhere; }
 .swatch { display: inline-block; flex: 0 0 auto; width: 14px; height: 14px; border-radius: 50%; }
-.swatch.point { background: #70a77a; border: 2px solid #24583b; }
+.swatch.point { background: #886f52; border: 2px solid #24583b; }
 .swatch.road { width: 23px; height: 4px; border-radius: 3px; background: #397da0; }
 .swatch.polygon { border-radius: 3px; background: #a9cbaa; border: 1px solid #397653; }
 .instructions { padding: 15px; border-radius: 9px; background: #eff5ef; }
