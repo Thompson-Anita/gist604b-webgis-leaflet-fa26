@@ -1,27 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- TODO: Add a page title -->
-
-  <!-- TODO: Add Leaflet CSS -->
-  
-  <!-- TODO: Add Leaflet JavaScript -->
-  
-  <!-- TODO: Add your custom stylesheet -->
-
-  <!-- TODO: Add your JavaScript file -->
-  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boulder Natural Areas & Roads — Leaflet Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="page-header">
+    <div>
+      <p class="eyebrow">WEEK 6 · GEOGRAPHIC DATA</p>
+      <h1>Boulder Natural Areas & Roads</h1>
+      <p class="subtitle">Three GeoJSON datasets displayed as independent Leaflet layers</p>
+    </div>
+    <span class="header-tag">LEAFLET MAP</span>
+  </header>
 
-  <!-- TODO: Add a header for your page -->
+  <main class="map-layout">
+    <section class="map-card" aria-label="Interactive map of Boulder area">
+      <div class="map-heading">
+        <div><span class="eyebrow">INTERACTIVE MAP</span><h2>Geographic overview</h2></div>
+        <span id="map-status" class="status">Preparing map…</span>
+      </div>
+      <div id="map" role="application" aria-label="Map showing natural area points, roads, and natural area polygons"></div>
+      <div id="map-error" class="error-message" role="alert" hidden></div>
+    </section>
+    <aside class="info-card">
+      <p class="eyebrow">MAP LAYERS</p>
+      <h2>Datasets</h2>
+      <ul class="legend">
+        <li><span class="swatch point"></span><span><strong>Natural area points</strong><small>NaturalAreaWeek6.geojson</small></span></li>
+        <li><span class="swatch road"></span><span><strong>Roads</strong><small>RoadsWeek6.geojson</small></span></li>
+        <li><span class="swatch polygon"></span><span><strong>Natural area polygons</strong><small>NatAreasPolyWeek6.geojson</small></span></li>
+      </ul>
+      <div class="instructions">
+        <h3>How to use the map</h3>
+        <p>Use the layer control in the upper-right corner of the map to turn datasets on or off.</p>
+        <p>Click a point, road, or polygon to see attributes from its GeoJSON feature.</p>
+        <p>Use the zoom buttons or your mouse wheel to zoom. The scale bar appears in the lower-left corner.</p>
+      </div>
+    </aside>
+  </main>
 
-  <!-- TODO: Map container (Leaflet targets this div by ID) -->
-    
-  <!-- TODO: Add a footer for your page -->
-  
+  <footer>Basemap © OpenStreetMap contributors · GeoJSON data supplied for Week 6</footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/map.js"></script>
 </body>
 </html>
