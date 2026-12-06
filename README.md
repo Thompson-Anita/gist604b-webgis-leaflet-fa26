@@ -12,7 +12,7 @@ Repository for building an interactive web mapping application using HTML, CSS, 
 **University of Arizona**
 
 ## Project Description
-[2–3 sentences describing what this project is about and what you built or analyzed.]
+This project looked at the spatial relationship between natural areas and road access in the Boulder Colorado area.  The project used point, line and polygons to visually represent how accessible natural areas are by vehicle.
 
 ## Tools and Technologies
 - Visual Studio Code
@@ -24,9 +24,15 @@ Repository for building an interactive web mapping application using HTML, CSS, 
 - Leaflet web map
 - Node.js
 - GeoJson data
+- Open Source Map (OSM)
+- ArcPro
 
 ## What I Did
-[3–5 bullet points summarizing the key tasks completed in this assignment.]
+For this project, I used data collected from OSM to create a Leaflet web map. For process:
+1. Prepared all data for use in ArcPro and saved files as .geojson files
+2. Started working in a local server to publish map
+3. Created and implemented a css file
+4. Published a live map
 
 ## How to View / Run
 Map is found at https://thompson-anita.github.io/gist604b-webgis-leaflet-fa26/
