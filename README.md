@@ -1,6 +1,36 @@
 # GIST 604B – WebGIS & Full-Stack Orchestration
 Repository for building an interactive web mapping application using HTML, CSS, JavaScript, and Leaflet.
-Boulder Natural Areas & Roads
+
+# Boulder Natural Areas & Roads
+
+**Student:** Anita Thompson
+
+**Course:** GIST 604B – Open Source GIS
+
+**Module:** M6 WebGIS & Full-Stack Orchestration
+
+**University of Arizona**
+
+## Project Description
+[2–3 sentences describing what this project is about and what you built or analyzed.]
+
+## Tools and Technologies
+- Visual Studio Code
+- Git
+- HTML 
+- CSS
+- JavaScript
+- CodePen
+- Leaflet web map
+- Node.js
+- GeoJson data
+
+## What I Did
+[3–5 bullet points summarizing the key tasks completed in this assignment.]
+
+## How to View / Run
+Map is found at https://thompson-anita.github.io/gist604b-webgis-leaflet-fa26/
+
 ## Repository Structure
     .
     ├── data/
